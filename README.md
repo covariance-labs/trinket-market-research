@@ -1,0 +1,1 @@
+# trinket-market-research
