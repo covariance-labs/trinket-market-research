@@ -1,6 +1,12 @@
 # CVL - Trinket Market Research
 
 ![Project](https://img.shields.io/badge/CVL-001-0D9488)
+![Status](https://img.shields.io/badge/Status-In_Progress-2563EB)
+![Research](https://img.shields.io/badge/Research-Quantitative-0D9488)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?logo=ruff&logoColor=black)
+![CCDS](https://img.shields.io/badge/Cookiecutter-Data_Science-0F172A)
 
 An exploratory research project investigating consumer behavior, pricing dynamics, and market trends within the collectible trinket market.
 
